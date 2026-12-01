@@ -299,6 +299,12 @@ Representative journals:
    *Authors:* A. Di Rienzo, **A. Faris**, M. Mingoia, C. Conte, L. Marinucci, G. Magi, M.C. Cufaro, P. Del Boccio, M. Maioli, A. Di Stefano, I. Cacciatore  
    *Journal:* J. Enzyme Inhib. Med. Chem. (2026)  
    *DOI:* [10.1080/14756366.2025.2596488](https://doi.org/10.1080/14756366.2025.2596488)
+   
+2. **Thymol-based derivatives as anticancer agents: design, synthesis, biological evaluation, and molecular docking studies**  
+   *Authors:* A. Di Rienzo, **A. Faris**, L. Klena, et al. (15 authors)  
+   *Journal:* Bioorganic Chemistry, 183 (2026), 110587.  
+   *DOI:* [10.1016/j.bioorg.2026.110587](https://doi.org/10.1016/j.bioorg.2026.110587)  
+   *Access:* Open Access (CC BY 4.0).
 
 ### 2025
 
