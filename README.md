@@ -4,8 +4,8 @@
 
 **Computational Chemistry | Structural Bioinformatics | AI | Multi-Omics**
 
-Explore my academic portfolio, research profiles, 
-and professional networks by clicking the icons below. 
+Explore my academic portfolio, research profiles,<br> 
+and professional networks by clicking the icons below.<br> 
                   👇
 <p align="left">
   <a href="https://abdelmoujoudfaris.github.io/">
