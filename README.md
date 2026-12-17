@@ -6,7 +6,7 @@
 
 <p align="left">
   <a href="https://abdelmoujoudfaris.github.io/">
-    <img src="https://cdn.simpleicons.org/googlechrome/2563EB" width="30" alt="Academic Portfolio"/>
+    <img src="https://raw.githubusercontent.com/AbdelmoujoudFaris/AbdelmoujoudFaris/main/icons/Badge%20de%20portfolio%20acad%C3%A9mique%20rouge%20et%20blanc.png" width="40" alt="Academic Portfolio"/>
   </a>&nbsp;&nbsp;
   <a href="https://www.linkedin.com/in/faris-abdelmoujoud-69b0ab1a7/">
     <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linkedin/linkedin-original.svg" width="30" alt="LinkedIn"/>
